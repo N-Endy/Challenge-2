@@ -5,7 +5,7 @@ using UnityEngine;
 public class PlayerControllerX : MonoBehaviour
 {
     public GameObject dogPrefab;
-    public float spawnCooldown = 1f; // seconds between spawns
+    public float spawnCooldown = 2f; // seconds between spawns
     private float nextSpawnTime = 0f;
 
     // Update is called once per frame
